@@ -174,7 +174,3 @@ eon/
 **Why predators?** Static obstacles do not create enough pressure. Moving threats force agents to develop spatial awareness and evasive behavior. Agents that cannot learn to avoid predators die quickly.
 
 **Why age-based absorption decay?** Prevents immortal optimal agents from dominating forever. Forces gene propagation while young. Creates realistic life cycle pressure.
-
-## License
-
-MIT
