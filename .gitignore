@@ -1,0 +1,56 @@
+# Rust
+target/
+*.rs.bk
+# Note: Cargo.lock is committed for reproducible builds (this is an application, not a library)
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+.env
+
+# Godot
+.godot/
+*.import
+export_presets.cfg
+*.translation
+
+# Godot binaries (don't commit editor executables)
+Godot_v*.exe
+Godot_v*.x86_64
+Godot_v*.app/
+
+# Saves and checkpoints (large files, optional to track)
+saves/checkpoint_*.json
+saves-old/
+
+# Archives
+*.zip
+*.tar.gz
+*.7z
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Logs
+*.log

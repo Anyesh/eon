@@ -1,0 +1,9 @@
+# Neural Network and ML
+numpy>=1.24.0
+torch>=2.1.0
+
+# For future Phase 3 (Genetic Algorithms)
+# deap>=1.4.0
+
+# Development and Testing
+pytest>=7.4.0
