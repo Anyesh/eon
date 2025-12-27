@@ -54,3 +54,7 @@ Thumbs.db
 
 # Logs
 *.log
+godot
+
+# Large video files (upload to YouTube instead)
+*.mp4

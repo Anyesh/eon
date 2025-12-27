@@ -9,6 +9,8 @@ Artificial life simulator. Agents start with random neural networks and figure o
 
 I wanted to see if complex behavior could emerge from pure evolutionary pressure, so I built this with Claude. Rust handles the simulation at 60 ticks/sec, Python runs NEAT for the neural evolution, Godot visualizes everything over WebSocket.
 
+![Eon Simulation](assets/screenshot-5.png)
+
 ## Architecture
 
 ```
